@@ -97,7 +97,7 @@ footer{margin-top:48px;font-size:.78rem;color:rgba(255,255,255,.5)}
 </header>
 <main id="main"></main>
 <script>
-const LINKS={tg:"https://t.me/marat_ws",wa:"https://wa.me/message/HVJ7NHFSZW36F1",mail:"mailto:maratandrejcenko8@mail.ru",voc:"https://wos-customer-intelligence-7.onrender.com/",abit:"https://maratandrejcenko8-ui.github.io/abiturienty-maket/",around:"https://maratandrejcenko8-ui.github.io/around-/",report:"https://maratandrejcenko8-ui.github.io/report/"};
+const LINKS={tg:"https://t.me/marat_ws",wa:"https://wa.me/message/HVJ7NHFSZW36F1",mail:"mailto:maratandrejcenko8@mail.ru",voc:"https://wos-customer-intelligence-7.onrender.com/",abit:"https://maratandrejcenko8-ui.github.io/abiturienty-maket/",chois:"https://maratandrejcenko8-ui.github.io/Chois-demo/",around:"https://maratandrejcenko8-ui.github.io/around-/",report:"https://maratandrejcenko8-ui.github.io/report/"};
 const T={
 ru:{
  role:"Портфолио", tabs:["Обо мне","Проекты","Навыки","Контакты"],
@@ -105,12 +105,13 @@ ru:{
  lead:"Делаю сайты, ИИ-сервисы и автоматизацию. Делаю вещи, которые можно открыть, потрогать и проверить.",
  chips:["Веб-разработка","ИИ и вайб-кодинг","Telegram-боты","Маркетинг","Китайский · HSK 4"],
  hsk:"В 2026 году сдавал международный экзамен по китайскому языку HSK 4", reach:"Связаться со мной", b1:"Смотреть проекты", b2:"Написать мне",
- stats:[["4","проекта"],["1","живой ИИ-продукт онлайн"]],
+ stats:[["5","проектов"],["1","живой ИИ-продукт онлайн"]],
  pTitle:"Проекты", pKick:"Что построено", all:"Все", fl:["Продукты","Сайты","Бизнес"],
  st:{live:"работает",dev:"в разработке",done:"сделано"},
  projects:[
   {k:"p",s:"live",t:"WOS VoC",d:"Сервис анализа отзывов с Wildberries и Ozon для брендов одежды. Собирает отзывы, находит повторяющиеся жалобы и показывает, что менять в карточке товара.",tags:["FastAPI","Python","ИИ-анализ","Render"],l:["voc","Открыть сервис"]},
   {k:"p",s:"live",t:"Демо-отчёт для бренда Around",d:"Интерактивный отчёт по ручной выборке из пяти скриншотов Telegram-обсуждений: повторяющиеся вопросы покупателей, сигналы, рекомендации для теста и ограничения методики.",tags:["HTML","Аналитика","Отчёт"],l:["around","Открыть отчёт"]},
+  {k:"p",s:"live",t:"Разбор Chois: ответы на вопросы и отзывы",d:"Демо для бренда домашней одежды: ответы на частые вопросы покупателей и разбор отзывов с главными темами, сигналами и рекомендациями.",tags:["HTML","Аналитика","Демо"],l:["chois","Открыть демо"]},
   {k:"p",s:"live",t:"Разбор диалогов с покупателями",d:"Страница для интернет-магазинов одежды: демо-отчёт на синтетических данных и форма, куда можно вставить свои диалоги и увидеть, из-за каких размеров, цветов и моделей теряются продажи. Разбор выполняется в браузере.",tags:["HTML","JavaScript","Демо"],l:["report","Открыть страницу"]},
   {k:"s",s:"live",t:"Лендинг поступления и обучения",d:"Страница с программами обучения и бесплатной консультацией: цены, преимущества, заявка через Telegram, WhatsApp или почту. Неофициальный сайт.",tags:["Лендинг","GitHub Pages"],l:["abit","Открыть страницу"]}
  ],
@@ -125,12 +126,13 @@ en:{
  lead:"I build websites, AI services and automation. I make things you can open, try and check.",
  chips:["Web development","AI & vibe coding","Telegram bots","Marketing","Chinese · HSK 4"],
  hsk:"In 2026 I took the international Chinese language exam HSK 4", reach:"Get in touch", b1:"See projects", b2:"Contact me",
- stats:[["4","projects"],["1","live AI product online"]],
+ stats:[["5","projects"],["1","live AI product online"]],
  pTitle:"Projects", pKick:"What I have built", all:"All", fl:["Products","Websites","Business"],
  st:{live:"live",dev:"in progress",done:"done"},
  projects:[
   {k:"p",s:"live",t:"WOS VoC",d:"A review analytics service for fashion brands on Wildberries and Ozon. It collects reviews, finds recurring complaints and shows what to change on the product page.",tags:["FastAPI","Python","AI analysis","Render"],l:["voc","Open the service"]},
   {k:"p",s:"live",t:"Demo report for the brand Around",d:"An interactive report based on a manual sample of five Telegram discussion screenshots: recurring customer questions, signals, recommendations to test and the limits of the method.",tags:["HTML","Analytics","Report"],l:["around","Open the report"]},
+  {k:"p",s:"live",t:"Chois analysis: customer Q&A and reviews",d:"A demo for a homewear brand: answers to common customer questions and a review analysis with main themes, signals and recommendations.",tags:["HTML","Analytics","Demo"],l:["chois","Open the demo"]},
   {k:"p",s:"live",t:"Customer dialogue analysis",d:"A page for online clothing stores: a demo report on synthetic data and a form where you can paste your own dialogues and see which sizes, colors and models lose sales. The analysis runs in the browser.",tags:["HTML","JavaScript","Demo"],l:["report","Open the page"]},
   {k:"s",s:"live",t:"Admissions and study landing page",d:"A page with study programs and a free consultation: prices, benefits, applications via Telegram, WhatsApp or email. An unofficial site.",tags:["Landing","GitHub Pages"],l:["abit","Open the page"]}
  ],
@@ -145,12 +147,13 @@ zh:{
  lead:"我做网站、AI 服务和自动化。我做的东西都可以打开、试用和检验。",
  chips:["网站开发","AI 与氛围编程","Telegram 机器人","营销","中文 · HSK 4"],
  hsk:"2026年参加了国际中文水平考试 HSK 四级", reach:"联系我", b1:"查看项目", b2:"联系我",
- stats:[["4","个项目"],["1","个在线 AI 产品"]],
+ stats:[["5","个项目"],["1","个在线 AI 产品"]],
  pTitle:"项目", pKick:"我做过的东西", all:"全部", fl:["产品","网站","商业"],
  st:{live:"已上线",dev:"开发中",done:"已完成"},
  projects:[
   {k:"p",s:"live",t:"WOS VoC",d:"面向 Wildberries 和 Ozon 服装品牌的评论分析服务。收集评论，找出反复出现的差评，并指出商品页面该改什么。",tags:["FastAPI","Python","AI 分析","Render"],l:["voc","打开服务"]},
   {k:"p",s:"live",t:"Around 品牌演示报告",d:"基于五张 Telegram 讨论截图的人工样本制作的互动报告：顾客反复提出的问题、信号、建议测试的方案以及方法的局限。",tags:["HTML","数据分析","报告"],l:["around","打开报告"]},
+  {k:"p",s:"live",t:"Chois 分析：顾客问答与评论",d:"面向家居服品牌的演示：常见顾客问题的回答，以及包含主要主题、信号和建议的评论分析。",tags:["HTML","数据分析","演示"],l:["chois","打开演示"]},
   {k:"p",s:"live",t:"顾客对话分析",d:"面向网上服装店的页面：用模拟数据做的演示报告，以及可以粘贴自己对话的表单，看看哪些尺码、颜色和款式在流失销量。分析在浏览器中完成。",tags:["HTML","JavaScript","演示"],l:["report","打开页面"]},
   {k:"s",s:"live",t:"升学与学习落地页",d:"展示学习项目和免费咨询的页面：价格、优势，可通过 Telegram、WhatsApp 或邮箱提交申请。非官方网站。",tags:["落地页","GitHub Pages"],l:["abit","打开页面"]}
  ],
