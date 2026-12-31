@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Портфолио Марата</title>
+<meta name="description" content="Ульмаскулов Марат Альбертович: сайты, ИИ-сервисы и автоматизация для бизнеса.">
+<meta property="og:title" content="Портфолио Марата">
+<meta property="og:description" content="Ульмаскулов Марат Альбертович: сайты, ИИ-сервисы и автоматизация для бизнеса.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Noto+Serif+Display:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
 <style>
@@ -247,7 +250,7 @@ function wordsRaw(txt,start,d){const a=txt.split(" ").filter(Boolean);return a.m
 function render(){
  const t=T[lang];document.documentElement.lang=lang==="zh"?"zh-CN":lang;
  const h=t.h;
- const hh=lang==="zh"?`${wordsRaw(h[0],0)}${h[1]}<em class="serif">${wordsRaw(h[2],4,500)}</em>`:`${wordsRaw(h[0],0)} <em class="serif">${wordsRaw(h[2],h[0].split(" ").length,500)}</em>`;
+ const hh=lang==="zh"?`${wordsRaw(h[0],0)}${h[1]}<em class="serif">${wordsRaw(h[2],4,500)}</em>`:`${wordsRaw(h[0],0)} ${wordsRaw(h[1],h[0].split(" ").length)} <em class="serif">${wordsRaw(h[2],h[0].split(" ").length+1,500)}</em>`;
  const mq=[...t.chips,...t.chips].map(c=>`<span>${c}</span>`).join("");
  const hl=(a)=>`${a[0]}<em class="serif">${a[1]||""}</em>`;
  $("#main").innerHTML=`
